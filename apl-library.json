@@ -1,0 +1,20 @@
+{
+  "name": "pid",
+  "package": "pid",
+  "version": "1.0.0",
+  "title": "مكتبة pid — مكتبة pid للغة APL للغة APL",
+  "description": "مكتبة pid للغة APL. كلمات عربية للغة APL تلف حزمة pid.",
+  "entry": "pid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pid"
+}
