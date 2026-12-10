@@ -3,7 +3,7 @@
  "package": "pid",
  "version": "1.0.0",
  "title": "مكتبة pid للغة APL",
- "description": "مكتبة pid للغة APL. كلمات عربية للغة APL تلف حزمة pid.",
+ "description": "ملفات معرّف العملية بأسماء عربية: القفل وكشف القدم والاستخدام كسياق.",
  "entry": "pid_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
